@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wormsurve - FIFO Queue Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <header class="top-header">
+        <button class="home-btn" onclick="location.reload()">
+            HOME SCREEN
+        </button>
+        <h1>WORMSURVE</h1>
+    </header>
+
+    <main class="game-layout">
+
+        <section class="board-section">
+            <div id="gameBoard" class="game-board"></div>
+        </section>
+
+        <aside class="status-panel">
+
+            <h3>STATUS</h3>
+
+            <div class="timer" id="timer">00:00</div>
+
+            <div class="stats">
+                <p>
+                    <span class="ball-icon red"></span>
+                    Balls: <strong id="balls">0</strong>
+                </p>
+
+                <p>
+                    <span class="ball-icon yellow"></span>
+                    Length: <strong id="length">6</strong>
+                </p>
+            </div>
+
+            <h4>BODY QUEUE</h4>
+
+            <div class="queue-labels">
+                <span>front</span>
+                <span>rear</span>
+            </div>
+
+            <div id="bodyQueue" class="body-queue"></div>
+
+            <button class="restart-btn" onclick="restartGame()">
+                RESTART GAME
+            </button>
+
+        </aside>
+    </main>
+
+    <div class="controls">
+        <button onclick="changeDirection('up')">▲</button>
+        <div>
+            <button onclick="changeDirection('left')">◀</button>
+            <button onclick="changeDirection('down')">▼</button>
+            <button onclick="changeDirection('right')">▶</button>
+        </div>
+    </div>
+
+    <div class="message" id="message">
+        Press an arrow key to start!
+    </div>
+    <div > Devlop By Sumit Ubale </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
